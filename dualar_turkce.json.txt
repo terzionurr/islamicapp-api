@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "kategori": "Sabah Duaları",
+    "baslik": "Uyanınca Okunacak Dua",
+    "dua_metni": "Bizi öldükten sonra dirilten Allah'a hamdolsun. Dönüş ancak O'nadır.",
+    "favori_mi": false
+  },
+  {
+    "id": 2,
+    "kategori": "Akşam Duaları",
+    "baslik": "Gece Uyumadan Önce",
+    "dua_metni": "Senin adınla, Allah'ım, ölür ve dirilirim. Bizi koru ve bağışla.",
+    "favori_mi": false
+  },
+  {
+    "id": 3,
+    "kategori": "Sıkıntı Duaları",
+    "baslik": "Zorluk Anında Okunacak Dua",
+    "dua_metni": "Allah bize yeter, O ne güzel vekildir. Rabbim, göğsümü genişlet ve işimi kolaylaştır.",
+    "favori_mi": false
+  },
+  {
+    "id": 4,
+    "kategori": "Şifa Duaları",
+    "baslik": "Hastalık Anında",
+    "dua_metni": "Ey insanların Rabbi! Şifa ver, şifa veren sensin. Senin vereceğin şifadan başka şifa yoktur. Hastalığı tamamen ortadan kaldıracak bir şifa ver.",
+    "favori_mi": false
+  },
+  {
+    "id": 5,
+    "kategori": "Yemek Duaları",
+    "baslik": "Yemekten Sonra",
+    "dua_metni": "Bizi yediren, içiren ve Müslümanlardan kılan Allah'a hamdolsun. Nimetlerimizi artır, eksiltme.",
+    "favori_mi": false
+  }
+]
